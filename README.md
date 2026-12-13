@@ -1,4 +1,4 @@
-# DayCore — a day tracker and a set of mini-tools.
+# ☀️ DayCore — a day tracker and a set of mini-tools.
 
 **[Vercel Live Demo](https://daycoretracker.vercel.app/)**
 
